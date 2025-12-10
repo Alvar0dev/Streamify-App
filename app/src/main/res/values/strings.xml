@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Streamify</string>
+    <string name="login">Login</string>
+    <string name="password">Password</string>
+    <string name="register">Register</string>
+    <string name="back">Back</string>
+    <string name="module_name">Higher Level training cycle in Multiplatform Application Development</string>
+    <string name="start">Start</string>
+    <string name="signup">Sign up</string>
+    <string name="toast_invalid_credentials">Invalid credentials</string>
+    <string name="email_hint">usuario@gmail.com</string>
+    <string name="new_user">New user</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="telephone_number">Telephone number</string>
+    <string name="repeat_password">Repeat password</string>
+    <string name="toast_user_exists">User already registered</string>
+    <string name="toast_password_mismatch">Passwords do not match</string>
+    <string name="platform_netflix">Netflix</string>
+    <string name="platform_hbo">HBO Max</string>
+    <string name="platform_disney">Disney+</string>
+    <string name="platform_amazon">Amazon Prime</string>
+    <string name="menu_help">Help</string>
+    <string name="menu_about">About</string>
+    <string name="item_movie_title_placeholder">Movie Title</string>
+    <string name="summary">Summary</string>
+    <string name="author_name">Alvaro Aguilar Cejas</string>
+    <string name="academic_year">2024-2026</string>
+    <string name="help_text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. Pellentesque sed dui ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aliquam nibh. Mauris ac mauris sed pede pellentesque fermentum. Maecenas adipiscing ante non diam. Proin sed quam. Sed vahicula, urna ut laoreet tempus, nisi odio vulputate magna, nec sollicitudin enim elit id libero. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos. Cras eleifend, leo ut vulputate malesuada, magna pede bibendum ipsum, vitae placerat magna sapien non dolor. Fusce quis quam. Cras elementum. Fusce dolor. Nulla facilisis. Vivamus vel sapien. Cras consectetuer, justo quis Responsive Design, neque tellus volutpat massa, et dapibus ligula ipsum a risus. Praesent sapien. Fusce libero. Vivamus est. Nunc tempor. Mauris vitae tortor. Integer sit amet diam. Praesent nonummy. Sed placerat. Praesent sit amet turpis. Integer eget elit. In hac habitasse platea dictumst. Nulla facilis. Proin sit amet lectus. In hac habitasse platea dictumst. Integer posuere. Praesent volutpat, libero quis Responsive Design, tellus neque suscipit nisl, et ultrices enim justo vel elit.</string>
+    <string name="action_help">Help</string>
+    <string name="action_about">About</string>
+    <string name="contact_info">Para más ayuda, puedes contactar con nosotros en soporte@streamify.com</string>
+</resources>
